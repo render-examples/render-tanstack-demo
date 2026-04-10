@@ -1,5 +1,5 @@
 export const BLUEPRINT_REPO_URL =
-  "https://github.com/render-examples/tan-stack-demo";
+  "https://github.com/render-examples/render-tanstack-demo";
 
 export function getBlueprintDeployUrl(): string {
   const u = new URL("https://render.com/deploy");

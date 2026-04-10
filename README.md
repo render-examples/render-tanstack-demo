@@ -2,7 +2,7 @@
 
 An interactive playground for exploring [TanStack Query](https://tanstack.com/query) and [TanStack Table](https://tanstack.com/table) with any public API.
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/render-examples/tanstack-playground)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/render-examples/render-tanstack-demo)
 
 ---
 
@@ -13,33 +13,33 @@ Paste any public JSON API URL and instantly see:
 - **TanStack Query** fetch the data, cache it, manage loading and error states, and handle background refetching
 - **TanStack Table** auto-detect columns from the JSON, then sort, filter, paginate, and toggle column visibility
 
-A live event log records every decision TanStack Query makes — cache hits, cache misses, stale data, invalidation — so you can see exactly what's happening under the hood.
+A live event log records every decision TanStack Query makes: cache hits, cache misses, stale data, invalidation. You can see exactly what's happening under the hood.
 
 ## Features
 
 ### TanStack Query capabilities
 
-- **Automatic caching** — switch between APIs; previously fetched data loads instantly from memory
-- **Loading & error states** — real-time status pills (Loading, Fetching, Fresh, Stale, Error)
-- **Stale time control** — configurable (5s / 30s / 1m / 5m) so you can watch data go stale in real time
-- **Cache actions** — Refetch, Invalidate, and Clear Cache buttons to test every cache behavior
-- **Response timing** — shows actual API response time in milliseconds
-- **CORS handling** — clear error messages when an API blocks browser requests
+- **Automatic caching**: switch between APIs; previously fetched data loads instantly from memory
+- **Loading & error states**: real-time status pills (Loading, Fetching, Fresh, Stale, Error)
+- **Stale time control**: configurable (5s / 30s / 1m / 5m) so you can watch data go stale in real time
+- **Cache actions**: Refetch, Invalidate, and Clear Cache buttons to test every cache behavior
+- **Response timing**: shows actual API response time in milliseconds
+- **CORS handling**: clear error messages when an API blocks browser requests
 
 ### TanStack Table capabilities
 
-- **Auto-column detection** — reads the JSON shape and generates columns automatically
-- **Sorting** — click any column header to sort ascending/descending
-- **Global search** — filter across all columns at once
-- **Column visibility** — toggle columns on/off
-- **Pagination** — page through results with configurable page size (5/10/20/50)
-- **Nested data** — flattens nested objects (e.g. `address.city`) into readable columns
+- **Auto-column detection**: reads the JSON shape and generates columns automatically
+- **Sorting**: click any column header to sort ascending/descending
+- **Global search**: filter across all columns at once
+- **Column visibility**: toggle columns on/off
+- **Pagination**: page through results with configurable page size (5/10/20/50)
+- **Nested data**: flattens nested objects (e.g. `address.city`) into readable columns
 
 ### General
 
-- **6 preset APIs** — JSONPlaceholder Users, Posts, PokeAPI, REST Countries, DummyJSON Products, and GitHub Repos
-- **JSON view** — toggle between table and raw JSON to inspect the full response
-- **Event log** — collapsible panel showing timestamped cache decisions in real time
+- **6 preset APIs**: JSONPlaceholder Users, Posts, PokeAPI, REST Countries, DummyJSON Products, and GitHub Repos
+- **JSON view**: toggle between table and raw JSON to inspect the full response
+- **Event log**: collapsible panel showing timestamped cache decisions in real time
 
 ## Shareable URLs
 
