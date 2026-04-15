@@ -1,3 +1,5 @@
+// Banner when the latest response is served from the Query cache.
+
 type CacheBannerProps = {
   cacheAgeSeconds: number;
 };

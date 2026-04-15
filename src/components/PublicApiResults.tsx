@@ -1,3 +1,5 @@
+// Results column: controls, optional cache banner, log, view toggle, table or JSON.
+
 import { ControlsBar } from "@/components/ControlsBar";
 import { CacheBanner } from "@/components/CacheBanner";
 import { DataTable } from "@/components/DataTable";

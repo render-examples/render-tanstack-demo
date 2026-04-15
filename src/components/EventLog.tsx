@@ -1,3 +1,5 @@
+// Collapsible list of cache and fetch events with timestamps.
+
 import { useEffect, useRef, useState } from "react";
 import { Button } from "render-dds";
 

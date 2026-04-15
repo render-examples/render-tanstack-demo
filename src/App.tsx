@@ -1,3 +1,5 @@
+// Root layout: URL state, public API hook + event log, embed-aware chrome.
+
 import { useCallback, useEffect, useState } from "react";
 import { ApiInput } from "@/components/ApiInput";
 import { AppFooter } from "@/components/AppFooter";

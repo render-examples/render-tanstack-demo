@@ -1,3 +1,5 @@
+// Render deploy URL and signup links with fixed Ojus UTM parameters.
+
 export const BLUEPRINT_REPO_URL =
   "https://github.com/render-examples/render-tanstack-demo";
 

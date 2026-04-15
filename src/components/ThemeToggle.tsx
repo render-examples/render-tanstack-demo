@@ -1,3 +1,5 @@
+// Persists light/dark preference on html.dark and localStorage.
+
 import { useEffect, useState } from "react";
 
 function getInitial(): "light" | "dark" {

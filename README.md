@@ -1,3 +1,5 @@
+[//]: # (TanStack Playground: quick start, deploy, URLs, troubleshooting.)
+
 # TanStack Playground
 
 Explore [TanStack Query](https://tanstack.com/query) and [TanStack Table](https://tanstack.com/table) against any public JSON API from the browser.
@@ -44,21 +46,6 @@ No environment variables for local dev or this static deploy.
 
 - **CORS errors in the browser:** the target API must allow your origin. Use a preset that supports browser access, or call the API from your own server instead.
 
-## Project layout
-
-```
-tanstack-demo/
-├── render.yaml
-├── index.html
-├── vite.config.ts
-└── src/
-    ├── App.tsx
-    ├── main.tsx
-    ├── components/
-    ├── hooks/          # usePublicApiResponse, useApiEventLog
-    └── lib/            # fetch-api, presets, url-state, blueprint helpers
-```
-
 ## Stack
 
 | Layer | Technology |
@@ -72,7 +59,7 @@ tanstack-demo/
 
 ## Contributing
 
-Issues and PRs: [github.com/render-examples/render-tanstack-demo](https://github.com/render-examples/render-tanstack-demo).
+Issues and PRs: [github.com/render-examples/render-tanstack-demo](https://github.com/render-examples/render-tanstack-demo). Fetch and cache behavior lives under `src/hooks/`; UI under `src/components/`.
 
 ## License
 

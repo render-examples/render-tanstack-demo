@@ -1,3 +1,5 @@
+# Render Blueprint: static site from dist/ with SPA fallback.
+
 services:
   - type: web
     name: tanstack-playground

@@ -1,3 +1,5 @@
+// useMutation + queryClient: fetch by URL, cache, refetch/invalidate/clear.
+
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useCallback, useEffect, useMemo, useRef } from "react";
 import { fetchApi } from "@/lib/fetch-api";

@@ -1,3 +1,5 @@
+// Top bar: GitHub, Deploy to Render, Sign up (UTMs), theme toggle.
+
 import { Link as DdsLink } from "render-dds";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { BLUEPRINT_REPO_URL, getBlueprintDeployUrl, renderSignupUrlWithUtms } from "@/lib/blueprint-deploy";

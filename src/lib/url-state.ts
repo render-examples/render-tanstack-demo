@@ -1,3 +1,5 @@
+// Read/write app state in the page query string for shareable URLs.
+
 export type UrlState = {
   url: string;
   staleTime: number;

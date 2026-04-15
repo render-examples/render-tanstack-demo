@@ -1,3 +1,5 @@
+// JSON GET helper: returns parsed body and round-trip time in ms.
+
 export type FetchApiResult = {
   data: unknown;
   elapsed: number;

@@ -1,3 +1,5 @@
+# Build output and local junk (keep repo clean for deploy).
+
 node_modules
 dist
 .DS_Store

@@ -1,3 +1,5 @@
+// TanStack Table: auto columns, sort, filter, pagination.
+
 import { useMemo, useState } from "react";
 import { Button, Card, CardContent } from "render-dds";
 import {

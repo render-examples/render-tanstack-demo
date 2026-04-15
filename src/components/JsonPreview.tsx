@@ -1,3 +1,5 @@
+// Syntax-highlighted JSON view with expand/collapse.
+
 import { useState } from "react";
 import { Card, CardContent } from "render-dds";
 

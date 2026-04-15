@@ -1,3 +1,5 @@
+// Status pills, stale time picker, Refetch / Invalidate / Clear cache.
+
 import { useEffect, useState } from "react";
 import { Button } from "render-dds";
 

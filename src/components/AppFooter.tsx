@@ -1,3 +1,5 @@
+// Footer: GitHub and stack line with Sign up on Render.
+
 import { Link as DdsLink } from "render-dds";
 import { BLUEPRINT_REPO_URL, renderSignupUrlWithUtms } from "@/lib/blueprint-deploy";
 

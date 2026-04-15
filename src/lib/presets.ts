@@ -1,3 +1,5 @@
+// Built-in demo API URLs for the preset chips.
+
 export type Preset = {
   label: string;
   url: string;

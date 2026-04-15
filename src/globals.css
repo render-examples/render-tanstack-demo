@@ -1,3 +1,5 @@
+/* App styles: Tailwind v4, render-dds theme, design tokens. */
+
 @import "tailwindcss";
 @import "render-dds/theme";
 

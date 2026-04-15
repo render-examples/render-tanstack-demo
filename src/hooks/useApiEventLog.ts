@@ -1,3 +1,5 @@
+// Derives human-readable log lines from fetch/cache lifecycle and stale timer.
+
 import { useQueryClient } from "@tanstack/react-query";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createLogEntry, type LogEntry } from "@/components/EventLog";

@@ -1,3 +1,5 @@
+// Full-width loading state for the first fetch.
+
 export function LoadingSpinner() {
   return (
     <div className="flex items-center justify-center gap-3 rounded-none border border-dashed border-border p-12 text-muted-foreground">
