@@ -56,7 +56,7 @@ function buildColumns(rows: Record<string, unknown>[]): ColumnDef<Record<string,
     header: key,
     cell: ({ getValue }: { getValue: () => unknown }) => {
       const v = getValue();
-      if (v == null) return "—";
+      if (v == null) return "-";
       const s = String(v);
       return s.length > 80 ? s.slice(0, 77) + "…" : s;
     },

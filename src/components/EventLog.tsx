@@ -41,14 +41,14 @@ export function EventLog({ entries, onClear }: { entries: LogEntry[]; onClear: (
           <div className="max-h-40 overflow-y-auto px-3 py-2">
             {entries.length === 0 ? (
               <p className="text-center text-xs text-muted-foreground">
-                Events appear as TanStack Query fetches, caches, and serves data…
+                Events appear as the app fetches, caches, and serves data…
               </p>
             ) : (
               <ul className="space-y-0.5">
                 {entries.map((e, i) => (
                   <li key={i} className="font-mono-data text-xs leading-relaxed">
                     <span className="text-muted-foreground/60">{e.time}</span>
-                    {" — "}
+                    {": "}
                     <span className={typeColors[e.type]}>{e.message}</span>
                   </li>
                 ))}

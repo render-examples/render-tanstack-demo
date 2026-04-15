@@ -36,11 +36,11 @@ export function ControlsBar({
   onInvalidate: () => void;
   onClearCache: () => void;
 }) {
-  const [elapsed, setElapsed] = useState("—");
+  const [elapsed, setElapsed] = useState("-");
   const [isStale, setIsStale] = useState(false);
 
   useEffect(() => {
-    if (!queryState.dataUpdatedAt) { setElapsed("—"); setIsStale(false); return; }
+    if (!queryState.dataUpdatedAt) { setElapsed("-"); setIsStale(false); return; }
     function tick() {
       const diff = Date.now() - queryState.dataUpdatedAt;
       setIsStale(diff > staleTime);
@@ -72,7 +72,7 @@ export function ControlsBar({
                   This API doesn't include <code className="rounded bg-red-600/10 px-1 py-0.5 font-mono text-[11px] dark:bg-red-400/10">Access-Control-Allow-Origin</code> headers, so browsers block the response for security.
                 </p>
                 <p>
-                  This is a browser restriction, not a TanStack issue. APIs that require auth keys or are server-to-server typically won't work from a browser.
+                  This is a browser restriction: not a TanStack issue. APIs that require auth keys or are server-to-server typically won't work from a browser.
                 </p>
               </div>
             ) : (

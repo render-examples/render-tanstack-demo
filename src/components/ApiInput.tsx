@@ -22,11 +22,11 @@ export function ApiInput({
       <CardHeader>
         <CardTitle className="text-center text-2xl">TanStack Playground</CardTitle>
         <CardDescription className="text-center text-sm">
-          Paste any public API URL — see how{" "}
+          Paste any public API URL: see how{" "}
           <code className="rounded-none bg-muted px-1 py-0.5 font-mono-data text-xs text-primary">
-            useQuery
+            useMutation
           </code>{" "}
-          fetches, caches, and{" "}
+          runs the request, how TanStack Query caches by URL, and how{" "}
           <code className="rounded-none bg-muted px-1 py-0.5 font-mono-data text-xs text-primary">
             useReactTable
           </code>{" "}
