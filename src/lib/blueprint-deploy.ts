@@ -16,5 +16,5 @@ export function renderSignupUrlWithUtms(content: string = "footer_link"): string
     utm_campaign: "ojus_demos",
     utm_content: content,
   });
-  return `https://render.com/register?${params.toString()}`;
+  return `https://dashboard.render.com/register?${params.toString()}`;
 }
