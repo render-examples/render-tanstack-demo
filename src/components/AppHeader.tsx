@@ -14,7 +14,7 @@ export function AppHeader() {
           href={BLUEPRINT_REPO_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex rounded-sm p-0.5 opacity-90 transition-opacity hover:opacity-100"
+          className="inline-flex items-center justify-center rounded-sm p-0.5 text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           title="View on GitHub"
           aria-label="View on GitHub"
         >
@@ -23,7 +23,7 @@ export function AppHeader() {
             alt=""
             width={20}
             height={20}
-            className="h-5 w-5"
+            className="h-5 w-5 dark:invert"
           />
         </a>
         <a href={getBlueprintDeployUrl()} target="_blank" rel="noopener noreferrer">
