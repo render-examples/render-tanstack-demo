@@ -1,20 +1,30 @@
-// Top bar: GitHub, Deploy to Render, Sign up (UTMs), theme toggle.
+// Top bar: GitHub (favicon), Deploy to Render, Sign up (UTMs), theme toggle — right-aligned.
 
 import { Link as DdsLink } from "render-dds";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { BLUEPRINT_REPO_URL, getBlueprintDeployUrl, renderSignupUrlWithUtms } from "@/lib/blueprint-deploy";
 
+const GITHUB_FAVICON = "https://github.githubassets.com/favicons/favicon.png";
+
 export function AppHeader() {
   return (
-    <header className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-4 py-2">
-      <div className="flex flex-wrap items-center gap-3">
+    <header className="flex flex-wrap items-center justify-end gap-3 border-b border-border px-4 py-2">
+      <div className="flex flex-wrap items-center justify-end gap-3">
         <a
           href={BLUEPRINT_REPO_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-sm font-medium text-primary underline underline-offset-2 hover:text-foreground"
+          className="inline-flex rounded-sm p-0.5 opacity-90 transition-opacity hover:opacity-100"
+          title="View on GitHub"
+          aria-label="View on GitHub"
         >
-          GitHub
+          <img
+            src={GITHUB_FAVICON}
+            alt=""
+            width={20}
+            height={20}
+            className="h-5 w-5"
+          />
         </a>
         <a href={getBlueprintDeployUrl()} target="_blank" rel="noopener noreferrer">
           <img
